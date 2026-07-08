@@ -1,0 +1,33 @@
+//kl tk hmne charo method se 4 api bnayi thi get,post,delete,patch,,
+//aaj hmne isme status code add kiya 
+
+//aur ek problem thi ki server restart hone pr sare notes delete ho jate the,, ye problem isliye hoti he kyoki hmne notes ko notes name ke array me save krte he, dikkt ye he ki suru me notes array khali he aur bad me data add krte he to server restart hone pr array waps khali ho jata he isliye hm database use krte he 
+
+//database: relational, non relational database
+//non relational (mongoDB)
+setup: 1. mongodb atlas
+2. click on project
+3. create project
+4. create cluster
+5. deploy
+6. create user
+5. chhose a aonnection method: 
+6. click connection
+7. copy url
+8. open mongo compass
+ new connection
+ paste url 
+ save and connect
+// abhi tk hmne atlas ko compass se connect kiya he na ki apne server se okk
+//compass: database me store data ko dekhne ke kaam me aata he bss
+//atlas: cloud database he 
+
+//aaj kiclass me hmne status code lgaye aur cloud database create kiya aur compass se connect kiya..
+
+
+
+
+
+
+//status code: jb client server pr request krta he to uska outcome kya nikla usko dikhan eke liye hm status code ka use krte he 
+//api ka response hmesh json me jayeha with status code
